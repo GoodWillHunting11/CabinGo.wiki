@@ -8,4 +8,4 @@
 ## 2. Hosting on Heroku
 
 ## 3. Spots
-* 
+* Logged in users can 
