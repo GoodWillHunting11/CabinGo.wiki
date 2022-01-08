@@ -29,7 +29,6 @@
 | createdAt    | timestamp    | not null              |
 | updatedAt    | timestamp    | not null              |
 * `userId` references `Users` table
-* `amenitiesId` references `Amenities` table
 
 # `Reviews`
 | column name | data type  | details                |
